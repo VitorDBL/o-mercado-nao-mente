@@ -21,7 +21,7 @@
     "inicio_corte": "2026-03-19",
     "ret_alta": {
       "Ibovespa": -0.077877,
-      "Itaú (ITUB4)": -0.10211,
+      "Itaú (ITUB4)": -0.102105,
       "Magazine Luiza (MGLU3)": -0.849981
     }
   },
@@ -75,19 +75,18 @@
   },
   "acumulado": {
     "inicio": "2019-01-02",
-    "fim": "2026-11-13",
+    "fim": "2026-11-19",
     "retorno": {
-      "Itaú (ITUB4)": 1.047747,
-      "Magazine Luiza (MGLU3)": -0.84192,
-      "Petrobras (PETR4)": 6.204542,
-      "Dólar (USD/BRL)": 0.453826,
-      "Vale (VALE3)": 1.36433,
-      "Ibovespa": 0.89489
+      "Itaú (ITUB4)": 0.941169,
+      "Magazine Luiza (MGLU3)": -0.834026,
+      "Petrobras (PETR4)": 5.786265,
+      "Dólar (USD/BRL)": 0.515941,
+      "Vale (VALE3)": 1.177418,
+      "Ibovespa": 0.828067
     },
     "inflacao": 0.506091,
     "perderam": [
-      "Magazine Luiza (MGLU3)",
-      "Dólar (USD/BRL)"
+      "Magazine Luiza (MGLU3)"
     ]
   }
 }
