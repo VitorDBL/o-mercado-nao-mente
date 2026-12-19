@@ -21,7 +21,7 @@
     "inicio_corte": "2026-03-19",
     "ret_alta": {
       "Ibovespa": -0.077877,
-      "Itaú (ITUB4)": -0.102102,
+      "Itaú (ITUB4)": -0.102107,
       "Magazine Luiza (MGLU3)": -0.849981
     }
   },
@@ -29,19 +29,19 @@
     "tabela": {
       "1º turno de 2022": {
         "Ibovespa": 0.055409,
-        "Petrobras (PETR4)": 0.079862,
+        "Petrobras (PETR4)": 0.079867,
         "Itaú (ITUB4)": 0.060895,
         "Vale (VALE3)": 0.027207
       },
       "2º turno de 2022": {
         "Ibovespa": 0.013079,
-        "Petrobras (PETR4)": -0.084737,
+        "Petrobras (PETR4)": -0.084743,
         "Itaú (ITUB4)": 0.029116,
         "Vale (VALE3)": -0.004745
       },
       "1º turno de 2026": {
         "Ibovespa": 0.077022,
-        "Petrobras (PETR4)": 0.081884,
+        "Petrobras (PETR4)": 0.081883,
         "Itaú (ITUB4)": 0.103726,
         "Vale (VALE3)": -0.009709
       },
@@ -75,16 +75,16 @@
   },
   "acumulado": {
     "inicio": "2019-01-02",
-    "fim": "2026-12-04",
+    "fim": "2026-12-18",
     "retorno": {
-      "Itaú (ITUB4)": 0.970078,
-      "Magazine Luiza (MGLU3)": -0.799212,
-      "Petrobras (PETR4)": 5.582693,
-      "Dólar (USD/BRL)": 0.458414,
-      "Vale (VALE3)": 1.150237,
-      "Ibovespa": 0.871017
+      "Itaú (ITUB4)": 0.860549,
+      "Magazine Luiza (MGLU3)": -0.818845,
+      "Petrobras (PETR4)": 5.662519,
+      "Dólar (USD/BRL)": 0.45978,
+      "Vale (VALE3)": 1.04859,
+      "Ibovespa": 0.813622
     },
-    "inflacao": 0.506091,
+    "inflacao": 0.511513,
     "perderam": [
       "Magazine Luiza (MGLU3)",
       "Dólar (USD/BRL)"
